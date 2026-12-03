@@ -16,7 +16,7 @@ I'm an undergraduate student majoring in Data Science at Ewha Womans University,
 
 #### 📚 Projects
 
-- **Search Result Quality AI: Intent-Aware Search Result Filtering** (Nov 2026 – Dec 2026) — Completed a team project delivering a Chrome extension that filters search results using query relevance, answer sufficiency, and topic-drift detection, with user-controlled restoration. The selected KURE-Reranker-nano achieved nDCG@10 0.8496 on MIRACL Korean dev and a median batch scoring time of 13.4 ms for 10 results on an RTX 5080. [[code & results]](https://github.com/yu1nxd/Search-Result-Quality-AI-Public)
+- **Search Result Quality AI: Intent-Aware Search Result Filtering** (Nov 2026 – Dec 2026) — Implemented the Chrome extension for a completed team project that filters search results using query relevance, answer sufficiency, and topic-drift detection. Connected model judgments to result filtering, score and warning displays, and user-controlled restoration. The team's KURE-Reranker-nano achieved nDCG@10 0.8496 on MIRACL Korean dev and a median batch scoring time of 13.4 ms for 10 results on an RTX 5080. [[code & results]](https://github.com/yu1nxd/Search-Result-Quality-AI-Public)
 
 - **Privacy Proxy: NLP-Based Privacy Protection for LLMs** (Aug 2026 – Nov 2026) — Collaborated on Korean NER model development and developed post-processing to combine NER and rule-based privacy detections, resolving overlapping spans based on detection evidence. Used a unified schema of 27 entity types to assess combined privacy risk and implemented risk-based retention, generalization, and tokenization policies. [[code]](https://github.com/KISIA-AI-Project-1)
 
